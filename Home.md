@@ -1,7 +1,7 @@
 Welcome to the ZeroKnowledge wiki!
 
 ## Math
-* Linear Algebra
+* [Linear Algebra](https://github.com/orisberlo/ZeroKnowledge/wiki/Linear-Algebra)
 * Calculus
 * Complex Analysis
 * Fourier Analysis
