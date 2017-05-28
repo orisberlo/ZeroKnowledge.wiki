@@ -1,5 +1,7 @@
 * Linear Equations
 * Vector Space
-* Solving Linear Eqautions
+* Solving Linear Equation
+* Linear Dependency
 * Linear Transformations
 * Rank Nullity
+* Dimension
